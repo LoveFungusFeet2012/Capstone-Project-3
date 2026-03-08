@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<head>
+    <body>
+        <h1>Resturant food slideshow</h1>
+        <!--Slide Show-->
+        <section>
+        <img class="mySlides" src="lion meat.webp" style="height:678px;">
+        <img class="mySlides" src="monkeys.jfif" style="height:678px;">
+        <img class="mySlides" src="pizzas.jfif" style="height:678px;">
+        <img class="mySlides" src="ramen.jfif" style="height:678px;">
+        <img class="mySlides" src="roasting duck.jfif" style="height:678px;">
+        <img class="mySlides" src="sushi.jfif" style="height:678px;">
+        <img class="mySlides" src="tacos.jfif" style="height:678px;">
+        </section>
+        <script>
+            // Automatic SlideShow  - change image every 3 seconds
+            var myIndex = 0;
+            carousel();
+            
+            function carousel() {
+                var i;
+                var x= document.getElementsByClassName("mySlides");
+                for (i = 0; i < x.length; i++) {
+                    x[i].style.display = "none";
+                }
+                myIndex++;
+                if (myIndex > x.length) {myIndex = 1}
+                x[myIndex].style.display = "block";
+                setTimeout(carousel, 3000);
+            }
+        </script>
+    </body>
+</head>
